@@ -1,1 +1,24 @@
-[Home](/Home)
+[[Home]]
+### Logistics
+* [[Office hours]]
+* [[Regrade requests]]
+### Setup
+* [[Getting an ECE account]]
+* [[Getting a terminal]]
+* [[Setting up X11 forwarding]]
+* [[Creating SSH shortcuts]]
+* [[Setting up 18240 paths]]
+* [[Using Sublime Text 3]]
+### handin240
+* [[FAQs]]
+* [[Overview]]
+### VCS
+* [[Compiling and Simulating with VCS]]
+* [[Simulating a single module]]
+* [[Waveform viewer]]
+### Quartus
+* [[Creating a new project]]
+* [[Useful things to know]]
+
+[[Lab guidance]]
+[[Working off-campus]]
