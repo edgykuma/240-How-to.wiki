@@ -9,3 +9,16 @@
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
 * [[Using Sublime Text 3]]
+### handin240
+* [[FAQs]]
+* [[Overview]]
+### VCS
+* [[Compiling an Simulating with VCS]]
+* [[Simulating a single module]]
+* [[Waveform viewer]]
+### Quartus
+* [[Creating a new project]]
+* [[Useful things to know]]
+
+[[Lab guidance]]
+[[Working off-campus]]
