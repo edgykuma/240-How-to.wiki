@@ -51,4 +51,4 @@ can help you set it up :-)
 
 # Next step
 Now that you have a terminal, we can go ahead and [set up X11
-forwarding](/Setup/Setting-up-X11-forwarding).
+forwarding](Setup/Setting-up-X11-forwarding).

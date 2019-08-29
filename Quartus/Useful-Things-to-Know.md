@@ -23,7 +23,7 @@ assignments then *nothing will happen* and you will be sad.
    * Click Tools &rarr; Programmer
    * Double-click on "Program Device (Open Programmer)" in the Task pane.
    * Click on the purple bacon icon in the toolbar
-![Quartus programmer](/img/quartus_prog.png)
+![Quartus programmer](img/quartus_prog.png)
 3. Check that the Hardware Setup field says "USB-Blaster." If it doesn't, click
    on on Hardware Setup. In the Currently selected hardware field, choose
    "USB-Blaster" and close the window.
@@ -51,7 +51,7 @@ save your new file. Name the file and ensure that the "Add file to current
 project" checkmark is selected before clicking save.
 
 ## How to change editor preferences
-![Quartus editor preferences](/img/quartus_editorprefs.png)
+![Quartus editor preferences](img/quartus_editorprefs.png)
 
 ## About the FPGA
    * Switches and LEDs are *active high*. A switch that is up means logic 1 and

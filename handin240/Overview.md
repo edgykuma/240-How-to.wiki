@@ -18,7 +18,7 @@ setup only needs to be done once.
 ### Initialization
 First of all, you'll have to make some edits to your `.bashrc` and
 `.bash_profile` (hopefully you'll have already done this beforehand, preferrably
-in preparation for Lab0). If you performed the [setup steps on the wiki](/home)
+in preparation for Lab0). If you performed the [setup steps on the wiki](Home)
 then you may skip Steps 1-5, and run `init_handin240`.
 
 1. **If you are not doing this on a computer in the ECE lab:** SSH into an ECE

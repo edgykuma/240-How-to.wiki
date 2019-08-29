@@ -1,4 +1,4 @@
-If you want to work on code on the ECE servers from off campus, see [Working Off Campus](./Working-Off-Campus)
+If you want to work on code on the ECE servers from off campus, see [Working Off Campus](Working-Off-Campus)
 
 Wow you're using Sublime! That's a great choice. Much easier to use than vim (looks at Edric). I'm used to Sublime Text 3, so this guide will reference that version in particular, but I believe Sublime Text 2 is similar enough that the same process should work fine.
 
@@ -18,17 +18,17 @@ I'll put my own here as an example. At the very least you should change the "use
 {
     // The tab key will cycle through the settings when first created
     // Visit http://wbond.net/sublime_packages/sftp/settings for help
-    
+
     // sftp, ftp or ftps
-    "type": "sftp",    
+    "type": "sftp",
     "host": "ece015.campus.ece.cmu.local",
     "user": "deanyons",
     "port": "22",
-    
+
     "remote_path": "/afs/ece/usr/deanyons/Private/",
     "connect_timeout": 10,
     "keepalive": 120,
-    
+
     "remote_encoding": "utf-8",
     "save_before_upload": true,
     "upload_on_save": true,

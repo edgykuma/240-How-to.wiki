@@ -3,7 +3,7 @@ over SSH. Because this class makes extensive use of VCS's waveform viewer and
 Quartus (both of which are GUIs), being able to use X11 forwarding when working
 remotely can be extremely convenient.
 
-Like the [previous page](/Setup/Getting-a-terminal), if you already have X11
+Like the [previous page](Setup/Getting-a-terminal), if you already have X11
 forwarding set up go ahead and give this page a skip.
 
 Once you've set up X11 on your computer, turn on X11 forwarding using the `-Y`
@@ -11,7 +11,7 @@ option such that your SSH command is so:
 ```bash
 ssh -Y $USERNAME@$HOST
 ```
-The page for [setting up your SSH config](/setup/Creating-SSH-shortcuts) will
+The page for [setting up your SSH config](Setup/Creating-SSH-shortcuts) will
 largely make this step unecessary.
 
 Choose your operating system:
@@ -64,4 +64,4 @@ VcXsrv before SSHing**.  A mild inconvenience, but that is the price us Windows
 plebs must pay.
 
 # Next step
-Now we can [set up our SSH shortcuts](/setup/Creating-SSH-shortcuts).
+Now we can [set up our SSH shortcuts](Setup/Creating-SSH-shortcuts).

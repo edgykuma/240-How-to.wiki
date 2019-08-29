@@ -24,7 +24,7 @@ vcs -sverilog -gui -R <filename>.sv
 This starts up a GUI interface to the simulator, known as DVE (Discovery Visual
 Environment).
 
-![DVE Waveform](/img/waveform.png)
+![DVE Waveform](img/waveform.png)
 
 #### Hierarchy Pane
 * Shows the different modules of your design and how they are nested within each other
@@ -48,7 +48,7 @@ Environment).
     * Press F5
     * Press the blue down arrow in the top left corner
 
-![Waveform simulation](/img/waveform_simulate.png)
+![Waveform simulation](img/waveform_simulate.png)
 
 ## Generating the signal waveform
 1. Highlight the signals in the Data Pane that you want displayed.

@@ -1,7 +1,7 @@
 In order to make use of the tools for this class, you will need an ECE account.
 Note that *this is separate from your Andrew account*. You can check to see if
 you have an account by trying to SSH into an ECE machine (if you're confused on
-how to do that, see [this page](/Setup/Creating-SSH-shortcuts)).
+how to do that, see [this page](Setup/Creating-SSH-shortcuts)).
 
 Otherwise, you may reset your ECE password by following the directions here:
 https://userguide.its.cit.cmu.edu/services/accounts-services/changing-ece-account-passwords/

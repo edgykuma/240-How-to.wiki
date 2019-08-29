@@ -25,7 +25,7 @@ quartus &
 ```
 A splash screen should appear
 
-![Quartus splash screen](/img/quartus_start.png)
+![Quartus splash screen](img/quartus_start.png)
 
 1. Click "Create New Project." A project is a collection of all files,
    databases, and information about your design.

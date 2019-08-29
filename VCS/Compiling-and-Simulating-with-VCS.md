@@ -56,4 +56,4 @@ vcs -sverilog -R <filename>.sv
 
 # Next step
 Next, let's see [how to compile a single module in a file with multiple
-modules](/VCS/Simulating-a-single-module).
+modules](VCS/Simulating-a-single-module).

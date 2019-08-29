@@ -13,7 +13,7 @@ overdue assignments will *not* work, as we do not accept late work.
 
 **If the homework is due at 5:00 PM and you're trying to submit at 4:59 PM...**
 
-![You're gonna have a bad time](/img/bad_time.jpg)
+![You're gonna have a bad time](img/bad_time.jpg)
 
 Please *please* **please** leave ample time before the deadline to submit. We
 are not responsible for your inability to plan accordingly.
@@ -44,7 +44,7 @@ clear after doing this, *then* go ahead and ask away.
 #### It says my handin directory wasn't found.
 It's likely that one of two things is happening:
 1. We haven't opened the handin yet on the servers. There may be a delay in
-   setting up the assignment, [or maybe we forgot to open it](/img/oops.png).
+   setting up the assignment, [or maybe we forgot to open it](img/oops.png).
    **Post a Piazza question so we can get on that**.
 2. Your name isn't in the class roster. This could be because you're on the
    waitlist, or there's some other administrative mistake. **Post a private
