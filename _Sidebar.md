@@ -13,7 +13,7 @@
 * [[FAQs]]
 * [[Overview]]
 ### VCS
-* [[Compiling an Simulating with VCS]]
+* [[Compiling and Simulating with VCS]]
 * [[Simulating a single module]]
 * [[Waveform viewer]]
 ### Quartus
