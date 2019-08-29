@@ -1,3 +1,3 @@
 [[Home]]
-## Logistics
+### Logistics
 [[Office Hours]]
