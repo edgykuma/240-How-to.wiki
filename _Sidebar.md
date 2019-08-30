@@ -1,4 +1,4 @@
-[[Home]]
+### [[Home]]
 ### Logistics
 * [[Office hours]]
 * [[Regrade requests]]
@@ -20,6 +20,6 @@
 * [[Creating a new project]]
 * [[Useful things to know]]
 
-[[Lab guidance]]
+### [[Lab guidance]]
 
-[[Working off-campus]]
+### [[Working off-campus]]
