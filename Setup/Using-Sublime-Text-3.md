@@ -39,6 +39,8 @@ I'll put my own here as an example. At the very least you should change the "use
 
 Now to use the server. Go to file > SFTP > Browse Server and click on the server you just created ("cmuece" or whatever you named it). It should prompt you to log in and then you should see a menu with a list of files and folders you can access.
 
+Note that because this SFTPs into the on-campus ECE machines, you will need to use a VPN when trying to work off-campus.
+
 You can download it here: https://www.cmu.edu/computing/software/all/cisco-anyconnect/
 
 Instructions for installing it are here: https://www.cmu.edu/computing/services/endpoint/network-access/vpn/how-to/
