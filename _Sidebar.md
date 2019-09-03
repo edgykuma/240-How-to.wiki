@@ -9,6 +9,9 @@
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
 * [[Using Sublime Text 3]]
+### Terminal Stuff
+* [[Using SSH]]
+* [[Copying files with SCP]]
 ### handin240
 * [[FAQs]]
 * [[Overview]]
