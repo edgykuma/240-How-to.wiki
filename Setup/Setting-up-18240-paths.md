@@ -33,5 +33,3 @@ You're done! That should be all the setup you need for work in 240. I recommend
 looking at the FAQ in case you run into other issues. If you ran into any
 problems during setup, then ask a question on Piazza, or drop by office hours.
 We're **always** here to help, and don't you forget that.
-
-TODO link FAQ
