@@ -2,6 +2,7 @@ If you've already gone through the tutorials on Canvas, I'm sure you're already
 sick of typing out the entire SSH command. This page will help you stop doing
 that.
 
+## About SSH shortcuts
 Inside of `~/.ssh/config` (if you already have the file), we can define SSH
 "shortcuts" so instead of typing, say:
 ```bash
@@ -13,6 +14,17 @@ ssh cmu
 ```
 Cool, right? Let's see how we can set that up.
 
+## Creating a `.ssh` folder
+If you do not have a `.ssh` folder, then you'll have to make one:
+```bash
+mkdir ~/.ssh
+```
+If you need to check if you have said folder, then run
+```bash
+ls ~/.ssh
+```
+
+## Modifying your SSH config
 We will be adding the following block of text to our `~/.ssh/config`
 ```
 Host cmu
@@ -47,6 +59,7 @@ So let's make these edits.
 You should now be able to use your SSH shortcuts. Note that these shortcuts
 **already have X11 forwarding enabled**, so no need to use the `-Y` flag.
 
+## Checking if it works
 ```bash
 ssh cmu
 ```
