@@ -32,7 +32,7 @@ User $ANDREWID
 ```
 Where the `XX` in `ece0XX...` is a number between `00` and `31`, inclusive.
 These are the available ECE machines you can SSH into, and `$ANDREWID` is just
-your Andrew ID.
+your Andrew ID. Note that you should not include the leading `$`.
 
 So let's make these edits.
 1. Open your config by typing in your Unix terminal: `vim ~/.ssh/config`.
