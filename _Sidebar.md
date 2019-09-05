@@ -12,6 +12,7 @@
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
+* [[Expanding tabs to spaces in Vim]]
 ### handin240
 * [[FAQs]]
 * [[Overview]]
