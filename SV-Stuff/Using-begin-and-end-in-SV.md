@@ -34,7 +34,7 @@ hardware!).
 logic [4:0] i;
 initial begin
     for (i = 5'd0; i < 5'd16; i++)
-    #10 a[3:0] = i[3:0];
+        #10 a[3:0] = i[3:0];
 end
 ```
 
@@ -54,9 +54,9 @@ Let's now consider another example
 logic [4:0] i;
 initial begin
     for (i = 5'd0; i < 5'd16; i++)
-    #10 a[3:0] = i[3:0];
-    if (out != expected_out)
-        $display("oops!");
+        #10 a[3:0] = i[3:0];
+        if (out != expected_out)
+            $display("oops!");
 end
 ```
 Now this is where we run into a problem. What I *want* to happen is 1) set `a`
