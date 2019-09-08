@@ -14,6 +14,9 @@
 * [[Using SSH]]
 * [[Copying files with SCP]]
 * [[Expanding tabs to spaces in Vim]]
+### SV Stuff
+* [[Using begin and end in SV]]
+* [[Breaking down long strings]]
 ### handin240
 * [[FAQs]]
 * [[Overview]]
