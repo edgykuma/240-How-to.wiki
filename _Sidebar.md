@@ -8,12 +8,14 @@
 * [[Setting up X11 forwarding]]
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
+#### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
 * [[Expanding tabs to spaces in Vim]]
+* [[Resolving locale errors]]
 ### SV Stuff
 * [[Using begin and end in SV]]
 * [[Breaking down long strings]]
