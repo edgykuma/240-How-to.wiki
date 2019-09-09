@@ -8,7 +8,7 @@
 * [[Setting up X11 forwarding]]
 * [[Creating SSH shortcuts]]
 * [[Setting up 18240 paths]]
-#### Text Editor Stuff
+### Text Editor Stuff
 * [[Using Sublime Text 3]]
 * [[Using Visual Studio Code]]
 ### Terminal Stuff
