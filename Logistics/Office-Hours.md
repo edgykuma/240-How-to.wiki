@@ -1,5 +1,4 @@
-Below is a table with the list of office hours for the semester. For your
-convenience, below the list are also pictures of each TA.
+Below is a table with the list of office hours for the semester.
 
 ## Regular office hours
 | Day       | Time          | TA                 |
@@ -22,6 +21,3 @@ may also be sitting at a table in the coves.
 
 If there isn't a TA during regularly scheduled Office Hours, please ping us on
 Piazza.
-
-## Course Staff
-Nothing yet!
