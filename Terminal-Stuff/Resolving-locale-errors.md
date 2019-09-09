@@ -8,11 +8,11 @@ This is an issue with your own locale settings (not with the ECE or Unix
 server's). It should be easily fixed by installing the locales.
 
 **On your local computer** (not SSH'd):
-1. Run
+1. Run the command below. You should get a rather bright pink screen.
 ```bash
 sudo dpkg-reconfigure locales
 ```
-and you should have a rather bright pink screen.
+
 2. *Using the arrow keys*, go down until you find `en_US.UTF-8 UTF-8`. Highlight
    that and hit Spacebar.
 3. Hit Enter.
