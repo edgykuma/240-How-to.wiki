@@ -11,9 +11,8 @@ worry. You'll come across them later in the semester.
 * `initial` blocks
 * `for` loops
 * conditionals (`if`, `else if`, `else`)
-* `always_comb` (you'll learn this next week, so don't worry about it)
-* `always_ff` (you'll learn this after your first exam, so don't worry about it
-  either)
+* `always_comb`
+* `always_ff`
 
 Another thing to note is that you technically don't have to *always* use
 `begin`/`end` on one condition: *the line of code that you would have put in the
