@@ -12,6 +12,7 @@ worry. You'll come across them later in the semester.
 * `for` loops
 * conditionals (`if`, `else if`, `else`)
 * `always_comb`
+* inside the cases in your `case` statements
 * `always_ff`
 
 Another thing to note is that you technically don't have to *always* use
