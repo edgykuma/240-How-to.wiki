@@ -6,7 +6,8 @@ The short answer is: anywhere you would use `{` or `}` in a programming language
 like C.
 
 The most common SV constructs you'll use in this class that can use `begin` and
-`end` are:
+`end` are below. If you see a construct you're not yet familiar with, don't
+worry. You'll come across them later in the semester.
 * `initial` blocks
 * `for` loops
 * conditionals (`if`, `else if`, `else`)
