@@ -14,6 +14,7 @@
 ### Terminal Stuff
 * [[Using SSH]]
 * [[Copying files with SCP]]
+* [[Configuring folder permissions with FS]]
 * [[Expanding tabs to spaces in Vim]]
 * [[Resolving locale errors]]
 ### SV Stuff
