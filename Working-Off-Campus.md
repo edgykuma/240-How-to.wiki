@@ -9,4 +9,4 @@ The main idea behind SSH Tunneling is to first SSH onto a CMU server that can be
 
 This can be done manually, SSH onto unix.andrew.cmu.edu, then SSH from there to ece0XX.campus.ece.cmu.local
 
-A more convenient way to do this however is to create an SSH shortcut. See [Creating SSH Shortcuts](Setup/Creating-SSH-Shortcuts) for more details.
+A more convenient way to do this however is to create an SSH shortcut. See [Creating SSH Shortcuts](Creating-SSH-Shortcuts) for more details.

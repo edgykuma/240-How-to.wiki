@@ -11,7 +11,7 @@ option such that your SSH command is so:
 ```bash
 ssh -Y $USERNAME@$HOST
 ```
-The page for [setting up your SSH config](Setup/Creating-SSH-shortcuts) will
+The page for [setting up your SSH config](Creating-SSH-shortcuts) will
 largely make this step unecessary.
 
 Choose your operating system:

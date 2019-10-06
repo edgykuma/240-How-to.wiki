@@ -14,8 +14,7 @@ forwarding**. If you get an error along the lines of
 Cannot connect to X server.
 Please check your DISPLAY settings
 ```
-then you will need to get that working. Guidance on that
-[here](Setup/Setting-up-X11-forwarding).
+then you will need to get that working. Guidance on that [here](Setting-up-X11-forwarding).
 
 ## Starting the waveform viewer
 Compile with the debug flag
