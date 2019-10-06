@@ -8,6 +8,15 @@ If you find yourself stuck when debugging, and you haven't tried the waveform
 viewer **you should try the waveform viewer**. Otherwise you won't get much
 sympathy from the TAs.
 
+It is worth noting that **if you are SSHing then you will need to set up X11
+forwarding**. If you get an error along the lines of
+```
+Cannot connect to X server.
+Please check your DISPLAY settings
+```
+then you will need to get that working. Guidance on that
+[here](Setup/Setting-up-X11-forwarding).
+
 ## Starting the waveform viewer
 Compile with the debug flag
 ```bash
