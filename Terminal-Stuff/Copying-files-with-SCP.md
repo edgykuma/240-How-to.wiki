@@ -43,7 +43,7 @@ username@hostname:path/to/file
 
 ## Using SSH shortcuts with SCP
 If you followed the guidance [for setting up SSH
-shortcuts](Setup/Creating-SSH-shortcuts) then you can substitute everything
+shortcuts](Creating-SSH-shortcuts) then you can substitute everything
 before the `:` with your shortcut.
 
 So the remote path now becomes

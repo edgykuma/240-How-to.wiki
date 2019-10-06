@@ -28,7 +28,7 @@ breaks.
 <a name="q3"></a>
 #### Why am I getting an error regarding "Reportlab"?
 You probably didn't install the dependencies as specified in the [initialization
-portion](/handin240/Overview#initialization) of the overview. Just run
+portion](Overview#initialization) of the overview. Just run
 ```bash
 init_handin240
 ```

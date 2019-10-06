@@ -11,7 +11,7 @@ This page is geared to help you with the latter solution.
 
 ## SSHing into an ECE machine
 ### The fast and painless way
-Follow the guidance on [this page](Setup/Getting-an-ECE-account) to set up SSH
+Follow the guidance on [this page](Getting-an-ECE-account) to set up SSH
 shortcuts. Then to SSH all you have to do is type
 ```bash
 ssh ece

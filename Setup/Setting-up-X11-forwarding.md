@@ -3,7 +3,7 @@ over SSH. Because this class makes extensive use of VCS's waveform viewer and
 Quartus (both of which are GUIs), being able to use X11 forwarding when working
 remotely can be extremely convenient.
 
-Like the [previous page](Setup/Getting-a-terminal), if you already have X11
+Like the [previous page](Getting-a-terminal), if you already have X11
 forwarding set up go ahead and give this page a skip.
 
 Once you've set up X11 on your computer, turn on X11 forwarding using the `-Y`
@@ -71,7 +71,7 @@ waveform viewer and you'll see what I'm talking about. Thankfully this can be
 improved. Not fixed completely, but improved.
 
 If you followed the steps in the [SSH shortcut
-setup](Setup/Creating-SSH-shortcuts) page then we'll just be adding a few lines
+setup](Creating-SSH-shortcuts) page then we'll just be adding a few lines
 to your `.ssh/config` file.
 
 First open it up
@@ -101,4 +101,4 @@ Save and quit. I find that these significantly speed up the X11 stuff for me,
 but like a lot of things computers, your mileage may vary.
 
 # Next step
-Now we can [set up our SSH shortcuts](Setup/Creating-SSH-shortcuts).
+Now we can [set up our SSH shortcuts](Creating-SSH-shortcuts).

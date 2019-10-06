@@ -86,4 +86,4 @@ be either on-campus on connected to the CMU VPN**.
 
 # Next step
 Finally, the last step for setting up your environment is [resolving your paths
-on the ECE machines](Setup/Setting-up-18240-paths).
+on the ECE machines](Setting-up-18240-paths).

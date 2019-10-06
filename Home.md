@@ -20,17 +20,17 @@ staff mailing list at
 In order to do the work in this class, you are *required* to have an ECE
 account, separate from your normal Andrew account.
 
-Follow the guidance on [this page](Setup/Getting-an-ECE-account) to do this.
+Follow the guidance on [this page](Getting-an-ECE-account) to do this.
 
 ## Setting up your environment
 Below is the order of pages I recommend you visit for setting up. If you know
 what you're doing and have done earlier pages, feel free to skip steps.
 
-**Everyone will have to do [Step 4](Setup/Setting-up-18240-paths) regardless.**
+**Everyone will have to do [Step 4](Setting-up-18240-paths) regardless.**
 The instructions there are specific to the course so 99.99% of you would not
 have done those steps yet.
 
-1. [Getting a terminal](Setup/Getting-a-terminal)
-2. [Setting up X11 forwarding](Setup/Setting-up-X11-forwarding)
-3. [Creating SSH shortcuts](Setup/Creating-SSH-shortcuts)
-4. [Setting up 18240 paths](Setup/Setting-up-18240-paths)
+1. [Getting a terminal](Getting-a-terminal)
+2. [Setting up X11 forwarding](Setting-up-X11-forwarding)
+3. [Creating SSH shortcuts](Creating-SSH-shortcuts)
+4. [Setting up 18240 paths](Setting-up-18240-paths)
