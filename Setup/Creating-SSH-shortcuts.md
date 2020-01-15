@@ -31,11 +31,10 @@ Host cmu
 Hostname unix.andrew.cmu.edu
 
 Host ece
-Hostname ece0XX.campus.ece.cmu.local
 ProxyCommand ssh -W %h:%p cmu
 
-Host ece.campus
-Hostname ece0XX.campus.ece.cmu.local
+Host ece ece.campus
+Hostname ece0XX.ece.local.cmu.edu
 
 Host cmu ece ece.campus
 ForwardX11 yes
