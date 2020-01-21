@@ -26,7 +26,7 @@ To skip having to type your password twice.
 If you are on campus wifi, or on the campus VPN then you should be able to SSH
 with
 ```bash
-ssh -Y <andrewid>@ece0XX.campus.ece.cmu.local
+ssh -Y <andrewid>@ece0XX.ece.local.cmu.edu
 ```
 Where `<andrewid>` is your Andrew ID, and `XX` in `ece0XX` is any number between
 `00` and `31`, inclusive.
