@@ -8,6 +8,14 @@ following points **before** you enter the queue. That way you can avoid having
 to wait a long time for an extremely simple solution, and avoid exasperating
 your TAs.
 
+#### Did *you* try diagnosing the problem?
+Before asking for help, it is both more valuable for your learning as well as
+better use of your time and your TA's time if you try to diagnose the issue,
+whether it's with the tools, your code, etc. If you can tell us what you tried,
+and what you suspect is going on, then we can dive right in to helping you
+without starting from Square 1. It's frustrating for both parties when the
+problem is, "It doesn't work."
+
 #### Did you try the waveform viewer?
 This cannot be stressed enough. Print statements can only get you so far with
 complex systems. If you haven't tried opening the waveform viewer for debugging
