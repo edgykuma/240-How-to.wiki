@@ -10,7 +10,7 @@ will not deduct them. The worst outcome for you when filing a regrade request is
 you don't gain any points, so *please* tell us if we make a mistake.
 
 ## Assignments (HW, lab, etc)
-We use [Piazza](https://piazza.com/class/jzcrwaedd3r1z9) for these requests.
+We use [Piazza](https://piazza.com/class/k4x15s6tid2cd) for these requests.
 
 Make sure you do the following:
 - Create a **private** Piazza post
