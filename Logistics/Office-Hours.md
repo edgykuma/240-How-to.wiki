@@ -3,16 +3,16 @@ Below is a table with the list of office hours for the semester.
 ## Regular office hours
 | Day       | Time          | TA                 |
 |-----------|---------------|--------------------|
-| Monday    | 1:00p - 2:00p | Edric Kusuma       |
-|           | 2:00p - 3:00p | Pallavi Bannai     |
-| Tuesday   | 3:00p - 4:00p | Michael Chen       |
-|           | 5:30p - 6:30p | Tom DeLauro        |
-| Wednesday | 5:30p - 6:30p | Irene Lin          |
-| Thursday  | 3:00p - 4:00p | Aldrich Ronquillo  |
-|           | 5:30p - 6:30p | Venkata Thallam    |
-| Friday    | 2:30p - 3:30p | Deanyone Su        |
-| Sunday    | 3:00p - 4:00p | Michael Cai        |
-|           | 4:00p - 5:00p | Jessica Meng       |
+| Monday    | 1:00p - 2:00p | Damla Senol        |
+|           | 3:00p - 4:00p | Michael Cai        |
+| Tuesday   | 5:30p - 6:30p | Tom DeLauro        |
+| Wednesday | 5:30p - 6:30p | Jeffrey Luo        |
+| Thursday  | 3:30p - 4:30p | Angel Peprah       |
+|           | 4:30p - 5:30p | Michael Chen       |
+|           | 5:30p - 6:30p | Ziyi Zuo           |
+| Friday    | 4:30p - 5:30p | Jessica Meng       |
+| Saturday  | 1:30p - 2:30p | Edric Kusuma       |
+| Sunday    | 2:00p - 3:00p | Tess Chan          |
 
 ### Location
 Unless announced otherwise, Office Hours will be held in the **ECE coves** (the
