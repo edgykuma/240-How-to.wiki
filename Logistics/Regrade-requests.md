@@ -18,7 +18,8 @@ Make sure you do the following:
 - Specify **which problem** has a mistake
 - Explain **what** the mistake is, and *why* you deserve points back
 
-A TA will reply to your post and notify you of the outcome.
+A TA will reply to your post and notify you of the outcome. Please submit
+your regrade requests a week after grades have been released.
 
 ## Exams
 You must **physically submit** a regrade request for exams. This can be
