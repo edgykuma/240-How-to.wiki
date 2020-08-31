@@ -72,9 +72,11 @@ ssh ece
 Will actually SSH into the ECE machines. Note that these machines are *usually*
 not available off-campus, but by doing something called "SSH tunneling" we can
 bypass this. Unfortunately as a consequence you will have to type in a password
-*twice*. **SUPER IMPORTANT**: The first password prompt will be your CMU
+*twice*. ~~**SUPER IMPORTANT**: The first password prompt will be your CMU
 password, while the second is your ECE password! Chances are they are one and
-the same, but just in case it isn't, keep that in mind.
+the same, but just in case it isn't, keep that in mind.~~ As of August 30, 2020,
+this is no longer the case due to the AFS/ECE credential merge. You should be
+able to use your CMU password for both prompts.
 
 ```bash
 ssh ece.campus
