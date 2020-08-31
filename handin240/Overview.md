@@ -1,9 +1,9 @@
-`handin240` is a handin utility tool for 18240 assignments. Meant to streamline
-student workflow with respect to code submissions with the intent of removing
-Autolab from the flow entirely, as well as make the lives of the (best) TAs
+handin240 is a handin utility tool for 18240 assignments. Meant to streamline 
+student workflow with respect to code submissions with the intent of removing 
+Autolab from the flow entirely, as well as make the lives of the (best) TAs 
 easier.
 
-Written in Python, intended for ver. 2.7.5.
+Written in Python, updated to Python3
 
 If you have any problems/questions *please read this in its entirety first*. If
 you still have problems/questions, then put up a post on Piazza or contact Edric
@@ -18,8 +18,7 @@ setup only needs to be done once.
 ### Initialization
 First of all, you'll have to make some edits to your `.bashrc` and
 `.bash_profile` (hopefully you'll have already done this beforehand, preferrably
-in preparation for Lab0). If you performed the [setup steps on the wiki](Home)
-then you may skip Steps 1-5, and run `init_handin240`.
+in preparation for Lab0).
 
 1. **If you are not doing this on a computer in the ECE lab:** SSH into an ECE
    machine. There is a Unix guide on Canvas if you're confused as to what SSH
@@ -77,6 +76,11 @@ example, to submit hw1 you would type into your terminal
 $ handin240 hw1
 ```
 
+You may find it helpful to see what else the script can do:
+```bash
+$ handin240 -h
+```
+
 The handin script will do the following:
 1. Checks to see that the file exists.
 2. If necessary, checks to see that the file compiles.
@@ -93,7 +97,7 @@ submit to Gradescope.
 ### Handing in bad files
 You may notice that if you try to hand in code that either does not exist, or
 does not compile, the handin aborts. This is intentional. As per course policy:
-**code that does not compile will receive zero points**.
+**code that does not compile will receive zero points**. No exceptions.
 
 Of course, sometimes you simply don't have time to finish all of an assignment.
 We get it, it happens all too often. If you want to handin an incomplete
