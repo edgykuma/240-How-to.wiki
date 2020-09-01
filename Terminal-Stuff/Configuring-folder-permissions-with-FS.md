@@ -31,8 +31,11 @@ cd labX
 Once you're in that folder, then you can simply use the following commands to
 give your lab partner access.
 ```bash
-fs sa . <labpartner-id> rlidwk
+fs sa . <labpartner-id> write
+fs sa . <labpartner-id>@andrew.cmu.edu write
 fs sa . system:anyuser none
+fs sa . system:ece none
+fs sa . system:authuser none
 ```
 This will give your lab partner (replace `<labpartner-id>` with their Andrew ID)
 read and write access to that `labX` folder, and deny any other user access.
@@ -49,11 +52,10 @@ and you should get something like
 ```
 Access list for . is
 Normal rights:
-    system:ece rl
     system:administrators rlidwka
-    system:authuser rl
     <your-id> rlidwka
     <partner-id> rlidwk
+    <partner-id>@andrew.cmu.edu rlidwk
 ```
 
 Now you can get the absolute path to your lab folder by typing
