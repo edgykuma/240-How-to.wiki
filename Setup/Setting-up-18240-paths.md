@@ -16,7 +16,14 @@ fi
 ```
 source /afs/ece.cmu.edu/class/ee240/bin/setup_240
 ```
-4. Exit out of the SSH session, and SSH into an ECE machine again.
+Note: As of F20, to ensure you don't have any permission errors when logging into Non-ECE machines, you will want to add a check to see if you are on the ECE machines:
+```
+if [ $(hostname) = *ece.local.cmu.edu ]; then
+  source /afs/ece.cmu.edu/class/ee240/bin/setup_240
+  # Feel free to add any other ECE-specific setup commands here
+fi
+```
+4. Exit out of the SSH session, and SSH into an ECE machine again. (Or run `source ~/.bashrc`)
 
 If everything worked, you should be able to run all of the following:
 ```bash
