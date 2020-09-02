@@ -45,9 +45,6 @@ into Powershell.
    instructions.
 
 That should be all you need to get a Unix terminal running on Windows.
-Personally I use a different terminal that looks and runs a little nicer, but
-the setup for that is a bit involved. Come by my (Edric's) office hours and I
-can help you set it up :-)
 
 # Next step
 Now that you have a terminal, we can go ahead and [set up X11
