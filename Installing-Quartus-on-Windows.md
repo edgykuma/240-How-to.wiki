@@ -34,7 +34,7 @@
 
 ![](https://i.imgur.com/k19euPM.jpg)
 
-> Alternatively, you can go to the [Terrasic website](http://www.terasic.com.tw/wiki/Altera_USB_Blaster_Driver_Installation_Instructions) to grab the drivers for USB Blaster ii there
+> Alternatively, you can go to the [Terrasic website](http://www.terasic.com.tw/wiki/Altera_USB_Blaster_Driver_Installation_Instructions) to grab the drivers for USB Blaster ii
 
 # Checking that everything works
 
