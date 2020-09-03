@@ -30,6 +30,7 @@
 ### Quartus
 * [[Creating a new project]]
 * [[Useful things to know]]
+* [[Installing Quartus on Windows]]
 
 ### [[Lab guidance]]
 
