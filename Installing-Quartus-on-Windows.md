@@ -12,7 +12,7 @@
 
 ![](https://i.imgur.com/d6h2HxQ.png)
 
-3. Install Device Drivers
+3. Install Device Drivers (so that Quartus is compatible with your board):
 
 > Open"Device Installer" in the Windows Search Bar
 
@@ -22,7 +22,7 @@
 
 ![](https://i.imgur.com/wAKzfEF.png)
 
-4. Installing the USB Drivers:
+4. Install the USB Drivers (so that Quartus can Program your board):
 
 > Run DPInst.exe, inside your Quartus installation (See directory below):
 
