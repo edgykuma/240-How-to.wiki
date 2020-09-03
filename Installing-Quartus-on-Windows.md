@@ -8,7 +8,7 @@
 ![](https://i.imgur.com/VsrJiY9.jpg)
 
 
-2. Un-tar and install Quartus
+2. Un-tar (You may need [7-zip](https://www.7-zip.org/) for this) and install Quartus
 
 ![](https://i.imgur.com/d6h2HxQ.png)
 
