@@ -63,6 +63,37 @@ It is worth noting that **whenever you want to use X11 forwarding, you must open
 VcXsrv before SSHing**.  A mild inconvenience, but that is the price us Windows
 plebs must pay.
 
+## Issues with WSL2
+If you're running into issues with X11 forwarding in WSL2, this section may be 
+useful to you. Many thanks to the student on Piazza for pointing this out!
+
+Reference: https://stackoverflow.com/questions/61110603/how-to-set-up-working-x11-forwarding-on-wsl2
+
+**This guide assumes you have WSL2 set up, [as per this page](https://github.com/edgykuma/240-How-to/wiki/Getting-a-terminal#windows)**.
+
+### Unblock incoming connections to access the X11 server
+1. Open Windows Security (Windows Defender) > Firewall & network protection
+1. Open "Allow an app through firewall"
+1. Scroll down until you see "VcXsrv windows xserver"
+1. Make sure BOTH private and public are enabled (you might have to unlock the setting by clicking "Change settings")
+
+### Fix forwarding on WSL2
+1. Open ~/.bashrc (on your WSL environment) and add the following lines to the bottom:
+```
+export DISPLAY=$(awk '/nameserver / {print $2; exit}' /etc/resolv.conf 2>/dev/null):0
+export LIBGL_ALWAYS_INDIRECT=1
+```
+1. Save and exit
+1. In your terminal, reload the bashrc with the command (without $): 
+```bash
+$ source ~/.bashrc
+```
+
+### Start X11 server with specific settings
+1. Run XLaunch (vcxsrv)
+1. On the third page of the configuration, make sure to tick "Disable access control"
+1. Finish setup and start the x server
+
 # Speeding up X11
 You may notice that opening those X11 windows on your laptop can be
 quite...*slow*. As you can imagine when working with GUIs like Quartus and the
