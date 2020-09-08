@@ -85,6 +85,25 @@ This one is special because it does not use SSH tunneling. It skips a step in
 that you don't have to type in two passwords, but **using this requires you to
 be either on-campus on connected to the CMU VPN**.
 
+## Resolving permission errors on .ssh/config
+You may run into a problem where trying to SSH gives an error like
+```
+Bad owner or permissions on...
+```
+
+To solve this, you can try taking ownership of the file:
+```bash
+sudo chown $USER ~/.ssh/config
+```
+(where `$USER` is your username in your terminal)
+
+Or, you can give yourself read/write permissions:
+```bash
+chmod 600 ~/.ssh/config
+```
+
+Reference: https://serverfault.com/questions/253313/ssh-returns-bad-owner-or-permissions-on-ssh-config
+
 # Next step
 Finally, the last step for setting up your environment is [resolving your paths
 on the ECE machines](Setting-up-18240-paths).
