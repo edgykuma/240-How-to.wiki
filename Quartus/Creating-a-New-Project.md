@@ -42,12 +42,12 @@ A splash screen should appear
    * Click Open
    * Click Add
 4. On Family & Device Settings [page 3 of 5], do the following:
-   * Under the Device Family section, change the Family to Cyclone IV E
-   * Under the "Show in 'Available devices'" list section, type **EP4CE115F29C7**
+   * Under the Device Family section, change the Family to Cyclone V
+   * Under the "Show in 'Available devices'" list section, type **5CEBA4F23C7**
      into the Name filter. This device name is super important (i.e. your design
      won't do anything if you get it wrong), so I suggest writing it down
      somewhere.
-   * Click the **EP4CE115F29C7** device under the Available devices section to
+   * Click the **5CEBA4F23C7** device under the Available devices section to
      select it.
    * Click Next
 5. On EDA Tool Settings [page 4 of 5] and Summary [page 5 of 5], do the
