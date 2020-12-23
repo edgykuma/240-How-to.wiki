@@ -36,8 +36,8 @@ It should have the same name as whatever you defined your top level module to
 be. More often than not this would be your `ChipInterface` module.
 
 #### Did you select the right device in Quartus?
-Make sure the device for your Quartus project is the **Cyclone IV E** family,
-device number **EP4CE115F29C7**.
+Make sure the device for your Quartus project is the **Cyclone V** family,
+device number **5CEBA4F23C7**.
 
 #### Did you import pin assignments?
 Grab the `DE0_CV_Stormchaser.qsf` file from Canvas, then click Assignments &rarr; 
