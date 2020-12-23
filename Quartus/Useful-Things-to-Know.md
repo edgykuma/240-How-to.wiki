@@ -5,8 +5,8 @@
 * Click the purple triangle play button in the toolbar
 
 ## How to Import Pin Assignments
-Download the `DE2_115.qsf` file from Canvas. Click Assignments &rarr; Import
-Assignments and select the file you just downloaded. Note that **this step is
+Download the `DE0_CV_Stormchaser.qsf` file from Canvas. Click Assignments &rarr; 
+Import Assignments and select the file you just downloaded. Note that **this step is
 critical** in getting your design to do something. If you forget to import pin
 assignments then *nothing will happen* and you will be sad.
 
