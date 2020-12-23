@@ -40,8 +40,8 @@ Make sure the device for your Quartus project is the **Cyclone IV E** family,
 device number **EP4CE115F29C7**.
 
 #### Did you import pin assignments?
-Grab the `DE2_115.qsf` file from Canvas, then click Assignments &rarr; Import
-Assignments and select this file.
+Grab the `DE0_CV_Stormchaser.qsf` file from Canvas, then click Assignments &rarr; 
+Import Assignments and select this file.
 
 ## General tips for success in lab
 1. **Read the handout**: There are a lot of details and nuances that may be
