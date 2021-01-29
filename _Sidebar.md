@@ -31,6 +31,8 @@
 * [[Creating a new project]]
 * [[Useful things to know]]
 * [[Installing Quartus on Windows]]
+### On Mac
+* [[Installing the Quartus VM]]
 
 ### [[Lab guidance]]
 
