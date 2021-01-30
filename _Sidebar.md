@@ -20,9 +20,6 @@
 ### SV Stuff
 * [[Using begin and end in SV]]
 * [[Breaking down long strings]]
-### handin240
-* [[FAQs]]
-* [[Overview]]
 ### VCS
 * [[Compiling and Simulating with VCS]]
 * [[Simulating a single module]]
@@ -31,9 +28,12 @@
 * [[Creating a new project]]
 * [[Useful things to know]]
 * [[Installing Quartus on Windows]]
-### On Mac
+### Quartus on Mac
 * [[Installing the Quartus VM]]
 * [[Quartus VM Troubles]]
+### handin240
+* [[FAQs]]
+* [[Overview]]
 
 ### [[Lab guidance]]
 
