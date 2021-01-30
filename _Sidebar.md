@@ -33,6 +33,7 @@
 * [[Installing Quartus on Windows]]
 ### On Mac
 * [[Installing the Quartus VM]]
+* [[Quartus VM Troubles]]
 
 ### [[Lab guidance]]
 
